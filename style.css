@@ -1,0 +1,83 @@
+.nav-img{
+    max-width: 80px;
+    height: auto;
+}
+.nav-item :hover {
+    color: blue; 
+}
+.navbar{
+    justify-content: space-around;
+}
+.nav-con{
+    display: flex;
+    justify-content: center;
+}
+.ban_links{
+    font-size: 25px;
+    color: rgb(31, 240, 194);
+}
+.txt{
+    color: white;
+}
+.txt1{
+    color: rgb(31, 240, 194);
+    font-weight: bold;
+}
+.ban-img{
+    max-width: 50%;
+    margin: auto;
+}
+.portfolio{
+    max-width: 70%;
+    margin: auto;
+    height: auto;
+}
+.portfolio img {
+    max-height: 300px;
+    width: auto;
+}
+
+.protfolio1{
+    border: 1px solid rgba(170, 167, 167, 0.959);
+}
+.protfolio2{
+    border: 1px solid rgba(170, 167, 167, 0.959);
+}
+.skillnEdu{
+    width: 77%;
+    margin: auto;
+}
+.contact{
+    max-width: 500px;
+    margin: auto;
+    justify-items: center;
+    border: 1px solid white;
+    box-shadow: 3px 3px 5px rgb(160, 156, 156);
+}
+.comment{
+    height: 100px;
+    width: auto;
+}
+.contact input{
+    background-color: transparent;
+     box-shadow: 3px 3px 2px rgb(197, 195, 195);
+     margin-bottom: 10px;
+     color: #00FFFF;
+     font-weight: bold;
+     font-size: small;
+}
+.contact ::placeholder{
+    color: rgb(201, 195, 195);
+}
+.sendbtn{
+    background-color:#6C757D;
+    width: 250px;
+    height: 40px;
+    color: #00FFFF;
+    font-size: small;
+    font-weight: bolder;
+}
+.foot{
+    font-size: small;
+    font-weight: bold;
+}
